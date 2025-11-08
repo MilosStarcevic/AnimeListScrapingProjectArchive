@@ -1,0 +1,160 @@
+Source,Target,Weight
+Comedy,Fantasy,7
+Comedy,Romance,5
+Adult Cast,Comedy,2
+Comedy,Mythology,2
+Comedy,Workplace,1
+Fantasy,Romance,4
+Adult Cast,Fantasy,2
+Fantasy,Mythology,4
+Fantasy,Workplace,1
+Adult Cast,Romance,1
+Mythology,Romance,1
+Romance,Workplace,1
+Adult Cast,Mythology,1
+Adult Cast,Workplace,1
+Mythology,Workplace,1
+Action,Comedy,7
+Action,Fantasy,12
+Action,Martial Arts,4
+Comedy,Martial Arts,1
+Fantasy,Martial Arts,3
+Action,Mystery,2
+Action,Historical,2
+Historical,Mystery,1
+Martial Arts,Mystery,1
+Historical,Martial Arts,1
+Fantasy,Josei,1
+Josei,Romance,1
+Action,Organized Crime,1
+Comedy,Organized Crime,1
+Action,Sci-Fi,4
+Action,Mecha,1
+Mecha,Sci-Fi,1
+Avant Garde,Fantasy,1
+Action,Romance,2
+Action,Harem,1
+Action,School,2
+Fantasy,Sci-Fi,3
+Fantasy,Harem,1
+Fantasy,School,2
+Romance,Sci-Fi,1
+Harem,Romance,1
+Romance,School,3
+Harem,Sci-Fi,1
+School,Sci-Fi,1
+Harem,School,1
+Comedy,Drama,1
+Comedy,School,3
+Comedy,Seinen,1
+Drama,Romance,1
+Drama,School,1
+Drama,Seinen,1
+Romance,Seinen,1
+School,Seinen,1
+Action,Adventure,4
+Action,Shounen,5
+Adventure,Fantasy,7
+Adventure,Shounen,3
+Fantasy,Shounen,5
+Horror,Music,1
+Comedy,Sports,1
+Comedy,Team Sports,1
+Sports,Team Sports,1
+Action,Gag Humor,1
+Action,Parody,1
+Comedy,Gag Humor,1
+Comedy,Parody,1
+Comedy,Shounen,1
+Fantasy,Gag Humor,1
+Fantasy,Parody,1
+Gag Humor,Parody,1
+Gag Humor,School,1
+Gag Humor,Shounen,1
+Parody,School,1
+Parody,Shounen,1
+School,Shounen,1
+Fantasy,Idols (Female),1
+Fantasy,Music,1
+Idols (Female),Music,8
+Historical,Seinen,1
+Music,Supernatural,1
+Mythology,Supernatural,2
+Music,Mythology,1
+Educational,Historical,1
+Historical,Slice of Life,1
+Adult Cast,Slice of Life,1
+Comedy,Sci-Fi,2
+Kids,Music,11
+Fantasy,Mahou Shoujo,5
+Fantasy,Romantic Subtext,1
+Fantasy,Kids,6
+Mahou Shoujo,Romantic Subtext,1
+Kids,Mahou Shoujo,5
+Kids,Romantic Subtext,1
+Adventure,Mahou Shoujo,1
+Adventure,Kids,2
+Fantasy,Showbiz,1
+Mahou Shoujo,Showbiz,1
+Kids,Showbiz,1
+Educational,Visual Arts,3
+Educational,Kids,3
+Kids,Visual Arts,3
+Adventure,Sci-Fi,3
+Action,Mythology,1
+Adventure,Mythology,2
+Mythology,Sci-Fi,1
+Sci-Fi,Shounen,1
+Mythology,Shounen,1
+Action,Anthropomorphic,1
+Anthropomorphic,Fantasy,1
+Fantasy,Historical,1
+Anthropomorphic,Historical,1
+Anthropomorphic,Shounen,1
+Historical,Shounen,1
+Erotica,Fantasy,1
+Fantasy,Isekai,3
+Erotica,Isekai,1
+Action,Adult Cast,2
+Action,Super Power,1
+Comedy,Mystery,1
+Comedy,Super Power,1
+Adult Cast,Mystery,1
+Mystery,Super Power,1
+Adult Cast,Super Power,1
+Action,Supernatural,1
+Action,Ecchi,1
+Comedy,Supernatural,2
+Comedy,Ecchi,1
+Ecchi,Supernatural,1
+Adult Cast,Adventure,1
+Shoujo,Slice of Life,1
+Fantasy,Reincarnation,1
+Isekai,Romance,1
+Reincarnation,Romance,1
+Isekai,Reincarnation,1
+Adventure,Comedy,1
+Comedy,Kids,1
+Fantasy,Supernatural,1
+Kids,Supernatural,1
+Kids,Mythology,1
+School,Sports,1
+Music,Sci-Fi,1
+Sci-Fi,Space,1
+Kids,Sci-Fi,1
+Music,Space,1
+Kids,Space,1
+Educational,Music,2
+Music,Visual Arts,2
+Anthropomorphic,Music,1
+Anthropomorphic,Workplace,1
+Music,Workplace,1
+Action,Video Game,1
+Adventure,Video Game,1
+Fantasy,Video Game,1
+Shounen,Video Game,1
+Music,Suspense,1
+Psychological,Suspense,1
+Music,Psychological,1
+Boys Love,Fantasy,1
+Boys Love,Isekai,1
